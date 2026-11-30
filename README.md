@@ -28,7 +28,7 @@ Available on the website: https://efog.tech/docs/keymap (or in the PDF directory
 | Name                             | Qty | Note                                                                 |
 |----------------------------------|-----|----------------------------------------------------------------------|
 | Endgame Trackball PCB            | 1   |                                                                      |
-| 3.7V battery                     | 1   | up to 102550, 3 pin 1.0 mm pitch, 1st pin negative                   |
+| 3.7V battery*                    | 1   | up to 102550, 3 pin 1.0 mm pitch, 1st pin negative                   |
 | Trackball                        | 1   | 50.8 mm to 55 mm                                                     |
 | PMW3610 and lens                 | 2   |                                                                      |
 | Vibration motor                  | 1   | coin type, 3V                                                        |
@@ -41,6 +41,8 @@ Available on the website: https://efog.tech/docs/keymap (or in the PDF directory
 | Magnet 4x2                       | 36  |                                                                      |
 | M2 screw, 4 mm                   | 22  | ISO7380                                                              |
 | Rubber foot                      | 4   | 0.5 mm thickness                                                     |
+
+*Any Li-ion or LiPo battery with 3 pins and ≥500 mAh. Example plug: [Amazon listing](https://www.amazon.com/Connectors-UL1571-Female-Compatible-Adapter/dp/B0F2391BJN). 
 
 ## Roadmap
 
