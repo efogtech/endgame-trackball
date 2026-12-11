@@ -43,6 +43,7 @@ Available on the website: https://efog.tech/docs/keymap (or in the PDF directory
 | Rubber foot                      | 4   | 0.5 mm thickness                                                     |
 
 *Any Li-ion or LiPo battery with 3 pins and ≥500 mAh. Example plug: [Amazon listing](https://www.amazon.com/Connectors-UL1571-Female-Compatible-Adapter/dp/B0F2391BJN). 
+Stock battery on Aliexpress: https://discord.com/channels/1406886533063118848/1577538190493876326/1581063820271558820
 
 ## Roadmap
 
