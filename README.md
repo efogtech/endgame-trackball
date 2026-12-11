@@ -42,7 +42,7 @@ Available on the website: https://efog.tech/docs/keymap (or in the PDF directory
 | M2 screw, 4 mm                   | 22  | ISO7380                                                              |
 | Rubber foot                      | 4   | 0.5 mm thickness                                                     |
 
-*Any Li-ion or LiPo battery with 3 pins and ≥500 mAh. Example plug: [Amazon listing](https://www.amazon.com/Connectors-UL1571-Female-Compatible-Adapter/dp/B0F2391BJN). \ 
+*Any Li-ion or LiPo battery with 3 pins and ≥500 mAh. Example plug: [Amazon listing](https://www.amazon.com/Connectors-UL1571-Female-Compatible-Adapter/dp/B0F2391BJN). \
 Stock battery on Aliexpress: https://www.aliexpress.us/item/3256813575162616.html
 
 ## Roadmap
