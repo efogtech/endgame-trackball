@@ -40,14 +40,15 @@ Okay, so you've got your package box. What now? First things first, let's see wh
 3. SLA printed parts: two knobs and one guide for assembly
 4. Battery — although, for the sake of shipping safety, it will likely already be installed in its place
 5. Flat printed cables (FPC)
-6. Two sets of PMW3610 sensors and their lenses
+6. Two sets of sensors with lenses
 
 ...and the rest of small things: a vibration motor, two ball bearings, three static bearings, magnets, heat-set inserts, M2 screws, rubber feet, a hex key and a tube of glue. 
 
 > [!NOTE]
 > If your kit contains separate encoder boards, please dispose of the ones in the panel.
 >
-> If you purchased the upgraded PAW3395 sensors, you will have two sets of sensor boards and lenses. Use the longer lenses for the PAW3395 boards.
+> If you purchased the upgraded PAW3395 sensors, you will have two sets of sensor boards. 
+> The ones from the main panel can be safely disposed of. 
 
 ## Required from your side
 
@@ -159,14 +160,11 @@ Alternatively, you can apply glue to the rods themselves (from the other side), 
 
 ### Gluing magnets on the keycaps
 
-> [!NOTE]
-> Gluing is recommended, but optional, for your keycaps. It's typically a tight fit.
-
 Take all your **magnets** and make a single rod (tower) out of them. Mark one side, either with your marker or by putting a small piece of paper between the last two magnets.
 
 _Always keep this side pointing upwards_, it will allow you to keep the polarity consistent.
 
-Apply glue to all the holes in the **keycaps** (not the buttons yet).
+Apply glue to all the holes in the **keycaps** (not the shell buttons yet).
 
 Note: you don't need to _pour_ glue, just make little dabs.
 
@@ -179,11 +177,9 @@ Take the **shell** and dab glue in each magnet hole.
 Install magnets in this way:
 
 1. Hold the shell, magnet holes facing up.
-1. Roughly line up a keycap to its matching button.
-1. Take one magnet and drop it into one of the button holes, it will orient itself to the right polarity.
-1. Continue with the second hole.
-1. Push the magnets firmly into their holes.
-1. Repeat for all the buttons.
+2. Roughly line up a keycap to its matching button.
+3. Take one magnet and drop it into one of the button holes, it will orient itself to the right polarity.
+4. Repeat for all the buttons.
 
 You're done with the magnets! You can put the glue away, you won't need it anymore.
 
@@ -286,10 +282,6 @@ Now is a great moment to test your assembly. Make sure it looks like this:
 ![final-step](./images/assembly/final-step.jpg)
 
 Connect the battery cable and then connect the USB cable. You should see a new input device in your system.
-
-> [!TIP]
-> Please be aware that the motherboard will not get powered after connecting the battery alone.
-> It is required to connect USB power to "bootstrap" the power distribution chip.  
 
 ## Shell and feet
 
