@@ -26,6 +26,9 @@
 
 ---
 
+> [!CAUTION]
+> Very important! Please make sure to remove BTUs or other bearings every time you assemble or disassemble your device. There are diagonal holes on the bottom which you can use with the stock hex key to push them out. You will break either your knobs or the shell if you leave bearings in place. 
+
 Okay, so you've got your package box. What now? First things first, let's see what you should have.
 
 ![preparation](./images/assembly/preparation.png)
@@ -290,6 +293,9 @@ Connect the battery cable and then connect the USB cable. You should see a new i
 
 ## Shell and feet
 
+> [!CAUTION]
+> Very important! Please make sure to remove BTUs or other bearings every time you assemble or disassemble your device. There are diagonal holes on the bottom which you can use with the stock hex key to push them out. You will break either your knobs or the shell if you leave bearings in place.
+
 Let's install the shell! Visually line up the holes and the knobs, then slide the shell onto the bottom part.
 
 ![shell](./images/assembly/shell1.png)
@@ -322,9 +328,6 @@ It is highly recommended to either build a fresh firmware, or [download one*](ht
 2. [Marshmellow UI](https://efog.tech/marshmellow-ui) — configuration tool
 3. [FAQ](https://github.com/efogtech/endgame-trackball/blob/main/FAQ.md)
 4. [Discord server](https://efog.tech/discord)
-
-> [!CAUTION]
-> Please make sure to remove BTUs or static bearings every time you assemble or disassemble your device. There are diagonal holes on the bottom which you can use with the stock hex key to push them out. You will break either knobs or the shell if you leave them in place. 
 
 *Please note that the upgraded sensors (PAW3395) require a [special firmware](https://github.com/efogtech/endgame-trackball-config/tree/paw3395)!
 
