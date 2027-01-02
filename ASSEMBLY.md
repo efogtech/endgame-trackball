@@ -45,8 +45,6 @@ Okay, so you've got your package box. What now? First things first, let's see wh
 ...and the rest of small things: a vibration motor, two ball bearings, three static bearings, magnets, heat-set inserts, M2 screws, rubber feet, a hex key and a tube of glue. 
 
 > [!NOTE]
-> If your kit contains separate encoder boards, please dispose of the ones in the panel.
->
 > If you purchased the upgraded PAW3395 sensors, you will have two sets of sensor boards. 
 > The ones from the main panel can be safely disposed of. 
 
